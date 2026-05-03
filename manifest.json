@@ -1,0 +1,19 @@
+{
+  "name": "Echo Report Professional v34",
+  "short_name": "Echo v34",
+  "description": "Fix getSystolic compatibility plus v33 mm input and tolerant valve parsing.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f8fb",
+  "theme_color": "#0b1e33",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
